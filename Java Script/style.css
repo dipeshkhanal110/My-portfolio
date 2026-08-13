@@ -1,0 +1,49 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: lightgray;
+    text-align: center;
+}
+
+h1 {
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background-color: black;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+
+div {
+    background-color: white;
+    margin: 20px;
+    padding: 30px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+li {
+    margin: 10px;
+}
+
+input {
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+}
+
